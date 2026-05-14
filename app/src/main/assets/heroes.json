@@ -1,0 +1,92 @@
+[
+  {
+    "id": "sangolli_rayanna",
+    "nameEn": "Sangolli Rayanna",
+    "nameKn": "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ",
+    "districtEn": "Belagavi",
+    "districtKn": "ಬೆಳಗಾವಿ",
+    "stories": [
+      {"textEn": "Sangolli Rayanna was a brave warrior. He fought the British East India Company.", "textKn": "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ ಒಬ್ಬ ಶೂರ ಯೋಧ. ಅವರು ಬ್ರಿಟಿಷರ ವಿರುದ್ಧ ಹೋರಾಡಿದರು.", "image": "img_warrior"},
+      {"textEn": "He was the army chief of Kittur under Rani Chennamma.", "textKn": "ಅವರು ರಾಣಿ ಚೆನ್ನಮ್ಮ ಅವರ ಸೈನ್ಯದ ಮುಖ್ಯಸ್ಥರಾಗಿದ್ದರು.", "image": "img_warrior"},
+      {"textEn": "He used hit-and-run tactics to challenge the large British army.", "textKn": "ಅವರು ಬ್ರಿಟಿಷ್ ಸೈನ್ಯವನ್ನು ಎದುರಿಸಲು ಗೆರಿಲ್ಲಾ ತಂತ್ರಗಳನ್ನು ಬಳಸಿದರು.", "image": "img_warrior"}
+    ],
+    "quiz": [
+      {"questionEn": "Who was the queen Rayanna fought for?", "questionKn": "ರಾಯಣ್ಣ ಯಾರ ಪರವಾಗಿ ಹೋರಾಡಿದರು?", "optionsEn": ["Rani Chennamma", "Onake Obavva", "Abbakka"], "optionsKn": ["ರಾಣಿ ಚೆನ್ನಮ್ಮ", "ಒನಕೆ ಓಬವ್ವ", "ಅಬ್ಬಕ್ಕ"], "correctAnswerIndex": 0},
+      {"questionEn": "Which kingdom did he belong to?", "questionKn": "ಅವರು ಯಾವ ಸಂಸ್ಥಾನಕ್ಕೆ ಸೇರಿದವರು?", "optionsEn": ["Mysuru", "Kittur", "Surapura"], "optionsKn": ["ಮೈಸೂರು", "ಕಿತ್ತೂರು", "ಸುರಪುರ"], "correctAnswerIndex": 1},
+      {"questionEn": "What type of warfare did he use?", "questionKn": "ರಾಯಣ್ಣ ಯಾವ ರೀತಿಯ ಯುದ್ಧ ತಂತ್ರ ಬಳಸಿದರು?", "optionsEn": ["Guerrilla", "Naval", "Aerial"], "optionsKn": ["ಗೆರಿಲ್ಲಾ", "ನೌಕಾ", "ವೈಮಾನಿಕ"], "correctAnswerIndex": 0}
+    ],
+    "statueLocation": "Nandagad, Belagavi"
+  },
+  {
+    "id": "kittur_chennamma",
+    "nameEn": "Kittur Chennamma",
+    "nameKn": "ಕಿತ್ತೂರು ಚೆನ್ನಮ್ಮ",
+    "districtEn": "Belagavi",
+    "districtKn": "ಬೆಳಗಾವಿ",
+    "stories": [
+      {"textEn": "Rani Chennamma was the Queen of Kittur who fought the British.", "textKn": "ರಾಣಿ ಚೆನ್ನಮ್ಮ ಕಿತ್ತೂರಿನ ರಾಣಿಯಾಗಿದ್ದರು. ಅವರು ಬ್ರಿಟಿಷರ ವಿರುದ್ಧ ಹೋರಾಡಿದರು.", "image": "img_queen"},
+      {"textEn": "She was one of the first female rulers to lead an armed rebellion.", "textKn": "ಸಶಸ್ತ್ರ ಬಂಡಾಯವನ್ನು ಮುನ್ನಡೆಸಿದ ಮೊದಲ ಮಹಿಳಾ ಆಡಳಿತಗಾರರಲ್ಲಿ ಇವರು ಒಬ್ಬರು.", "image": "img_queen"},
+      {"textEn": "She is a symbol of courage for all Indians.", "textKn": "ಅವರು ಎಲ್ಲಾ ಭಾರತೀಯರಿಗೆ ಧೈರ್ಯದ ಸಂಕೇತವಾಗಿದ್ದಾರೆ.", "image": "img_queen"}
+    ],
+    "quiz": [
+      {"questionEn": "Which kingdom did she rule?", "questionKn": "ಅವರು ಯಾವ ರಾಜ್ಯ ಆಳಿದರು?", "optionsEn": ["Kittur", "Mysuru", "Jhansi"], "optionsKn": ["ಕಿತ್ತೂರು", "ಮೈಸೂರು", "ಝಾನ್ಸಿ"], "correctAnswerIndex": 0},
+      {"questionEn": "Who did she fight against?", "questionKn": "ಅವರು ಯಾರ ವಿರುದ್ಧ ಹೋರಾಡಿದರು?", "optionsEn": ["British", "Mughals", "French"], "optionsKn": ["ಬ್ರಿಟಿಷರು", "ಮೊಘಲರು", "ಫ್ರೆಂಚರು"], "correctAnswerIndex": 0},
+      {"questionEn": "Rani Chennamma is a symbol of...", "questionKn": "ರಾಣಿ ಚೆನ್ನಮ್ಮ ಯಾವುದರ ಸಂಕೇತ?", "optionsEn": ["Courage", "Fear", "Dancing"], "optionsKn": ["ಧೈರ್ಯ", "ಭಯ", "ನೃತ್ಯ"], "correctAnswerIndex": 0}
+    ],
+    "statueLocation": "Kittur, Belagavi"
+  },
+  {
+    "id": "onake_obavva",
+    "nameEn": "Onake Obavva",
+    "nameKn": "ಒನಕೆ ಓಬವ್ವ",
+    "districtEn": "Chitradurga",
+    "districtKn": "ಚಿತ್ರದುರ್ಗ",
+    "stories": [
+      {"textEn": "Obavva was a brave woman who defended Chitradurga Fort alone.", "textKn": "ಓಬವ್ವ ಚಿತ್ರದುರ್ಗದ ಕೋಟೆಯನ್ನು ಏಕಾಂಗಿಯಾಗಿ ರಕ್ಷಿಸಿದ ವೀರ ಮಹಿಳೆ.", "image": "img_fort"},
+      {"textEn": "She used a pestle (Onake) to stop the enemy soldiers.", "textKn": "ಶತ್ರು ಸೈನಿಕರನ್ನು ತಡೆಯಲು ಅವರು ಒನಕೆಯನ್ನು ಬಳಸಿದರು.", "image": "img_pestle"},
+      {"textEn": "Her bravery is celebrated in the history of Karnataka.", "textKn": "ಅವರ ಶೌರ್ಯ ಕರ್ನಾಟಕದ ಇತಿಹಾಸದಲ್ಲಿ ಚಿರಸ್ಥಾಯಿಯಾಗಿದೆ.", "image": "img_fort"}
+    ],
+    "quiz": [
+      {"questionEn": "What weapon did Obavva use?", "questionKn": "ಓಬವ್ವ ಯಾವ ಆಯುಧ ಬಳಸಿದರು?", "optionsEn": ["Sword", "Pestle (Onake)", "Bow"], "optionsKn": ["ಕತ್ತಿ", "ಒನಕೆ", "ಬಿಲ್ಲು"], "correctAnswerIndex": 1},
+      {"questionEn": "Which fort did she defend?", "questionKn": "ಅವರು ಯಾವ ಕೋಟೆಯನ್ನು ರಕ್ಷಿಸಿದರು?", "optionsEn": ["Mysuru", "Chitradurga", "Hampi"], "optionsKn": ["ಮೈಸೂರು", "ಚಿತ್ರದುರ್ಗ", "ಹಂಪಿ"], "correctAnswerIndex": 1},
+      {"questionEn": "Whose army was attacking?", "questionKn": "ಯಾರ ಸೈನ್ಯ ದಾಳಿ ಮಾಡುತ್ತಿತ್ತು?", "optionsEn": ["Hyder Ali", "British", "Marathas"], "optionsKn": ["ಹೈದರ್ ಅಲಿ", "ಬ್ರಿಟಿಷರು", "ಮರಾಠರು"], "correctAnswerIndex": 0}
+    ],
+    "statueLocation": "Chitradurga Fort"
+  },
+  {
+    "id": "kuvempu",
+    "nameEn": "Kuvempu",
+    "nameKn": "ಕುವೆಂಪು",
+    "districtEn": "Shivamogga",
+    "districtKn": "ಶಿವಮೊಗ್ಗ",
+    "stories": [
+      {"textEn": "Kuvempu was a legendary poet and Jnanpith award winner.", "textKn": "ಕುವೆಂಪು ಒಬ್ಬ ಶ್ರೇಷ್ಠ ಕವಿ ಮತ್ತು ಬರಹಗಾರರು.", "image": "img_poet"},
+      {"textEn": "He wrote the state anthem of Karnataka.", "textKn": "ಅವರು ಕರ್ನಾಟಕದ ನಾಡಗೀತೆಯನ್ನು ಬರೆದಿದ್ದಾರೆ.", "image": "img_poet"},
+      {"textEn": "He spread the message of Universal Humanism.", "textKn": "ಅವರು ವಿಶ್ವ ಮಾನವ ಸಂದೇಶವನ್ನು ಸಾರಿದರು.", "image": "img_poet"}
+    ],
+    "quiz": [
+      {"questionEn": "What is Kuvempu famous for?", "questionKn": "ಕುವೆಂಪು ಯಾವುದಕ್ಕೆ ಪ್ರಸಿದ್ಧರು?", "optionsEn": ["War", "Poetry", "Sports"], "optionsKn": ["ಯುದ್ಧ", "ಕವನ", "ಕ್ರೀಡೆ"], "correctAnswerIndex": 1},
+      {"questionEn": "What did he write for the state?", "questionKn": "ಅವರು ರಾಜ್ಯಕ್ಕಾಗಿ ಏನನ್ನು ಬರೆದರು?", "optionsEn": ["Constitution", "Anthem", "News"], "optionsKn": ["ಸಂವಿಧಾನ", "ನಾಡಗೀತೆ", "ಸುದ್ದಿ"], "correctAnswerIndex": 1},
+      {"questionEn": "Which award did he win first?", "questionKn": "ಅವರು ಮೊದಲು ಯಾವ ಪ್ರಶಸ್ತಿ ಗೆದ್ದರು?", "optionsEn": ["Nobel", "Jnanpith", "Oscar"], "optionsKn": ["ನೋಬೆಲ್", "ಜ್ಞಾನಪೀಠ", "ಆಸ್ಕರ್"], "correctAnswerIndex": 1}
+    ],
+    "statueLocation": "Kuppali, Shivamogga"
+  },
+  {
+    "id": "abbakka",
+    "nameEn": "Rani Abbakka",
+    "nameKn": "ರಾಣಿ ಅಬ್ಬಕ್ಕ",
+    "districtEn": "Dakshina Kannada",
+    "districtKn": "ದಕ್ಷಿಣ ಕನ್ನಡ",
+    "stories": [
+      {"textEn": "Rani Abbakka was the first female freedom fighter to fight the Portuguese.", "textKn": "ರಾಣಿ ಅಬ್ಬಕ್ಕ ಪೋರ್ಚುಗೀಸರ ವಿರುದ್ಧ ಹೋರಾಡಿದ ಮೊದಲ ಮಹಿಳಾ ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟಗಾರ್ತಿ.", "image": "img_queen"},
+      {"textEn": "She ruled over Ullal and defended it bravely.", "textKn": "ಅವರು ಉಳ್ಳಾಲವನ್ನು ಆಳಿದರು ಮತ್ತು ಅದನ್ನು ವೀರಾವೇಶದಿಂದ ರಕ್ಷಿಸಿದರು.", "image": "img_fort"},
+      {"textEn": "She is known as 'Abhaya Rani' for her fearlessness.", "textKn": "ಅವರ ನಿರ್ಭಯತೆಗಾಗಿ ಅವರನ್ನು 'ಅಭಯ ರಾಣಿ' ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.", "image": "img_queen"}
+    ],
+    "quiz": [
+      {"questionEn": "Who did Abbakka fight?", "questionKn": "ಅಬ್ಬಕ್ಕ ಯಾರ ವಿರುದ್ಧ ಹೋರಾಡಿದರು?", "optionsEn": ["British", "Portuguese", "French"], "optionsKn": ["ಬ್ರಿಟಿಷರು", "ಪೋರ್ಚುಗೀಸರು", "ಫ್ರೆಂಚರು"], "correctAnswerIndex": 1},
+      {"questionEn": "Where was her kingdom?", "questionKn": "ಅವರ ರಾಜ್ಯ ಎಲ್ಲಿದೆ?", "optionsEn": ["Ullal", "Mysuru", "Hampi"], "optionsKn": ["ಉಳ್ಳಾಲ", "ಮೈಸೂರು", "ಹಂಪಿ"], "correctAnswerIndex": 0},
+      {"questionEn": "What is her popular title?", "questionKn": "ಅವರ ಜನಪ್ರಿಯ ಬಿರುದು ಏನು?", "optionsEn": ["Abhaya Rani", "Shanti Rani", "Veera Rani"], "optionsKn": ["ಅಭಯ ರಾಣಿ", "ಶಾಂತಿ ರಾಣಿ", "ವೀರ ರಾಣಿ"], "correctAnswerIndex": 0}
+    ],
+    "statueLocation": "Ullal, Mangaluru"
+  }
+]
